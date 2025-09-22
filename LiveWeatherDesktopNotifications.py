@@ -21,7 +21,7 @@ if "results" in geo_res:
     if "current_weather" in weather_res:
         temp = weather_res['current_weather']['temperature']
         wind = weather_res['current_weather']['windspeed']
-        weather_info = f"Lämpötila {round(temp)} git °C, Tuuli {round(wind/3.6,1)} m/s"
+        weather_info = f"Lämpötila {round(temp)} °C, Tuuli {round(wind/3.6)} m/s"
 
         print("Weather:", weather_info)
 
