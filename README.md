@@ -1,1 +1,1 @@
-"# LiveWeatherDesktopNotifications" 
+This is live weather desktop app from https://www.geeksforgeeks.org/python/get-live-weather-desktop-notifications-using-python/ 
